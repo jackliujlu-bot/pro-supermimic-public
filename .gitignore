@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+deploy_rpo/logs/
+deploy_rpo/live_*.log
+deploy_rpo/cmds.txt
+deploy_rpo/current_run
+deploy_rpo/show.pid
